@@ -1,0 +1,6 @@
+{
+  "name": "Atmosphere Live",
+  "description": "Interactive weather tracker with live atmospheric animations, country weather checks, and AI climate summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
